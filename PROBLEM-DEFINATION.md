@@ -26,4 +26,33 @@ _Step.1: prepare a list of design objectives_
 | SI No. | Observation from Surveys | Requirements |
 |--------|--------------------------|--------------|
 | 1 | Weight of Machine | Easy to carry and transportable |
-| 2 | 
+| 2 | Cost | Cost Should be minimum |
+| 3 | Materials to be used | Materials used to build must be light weight |
+| 4 | Number of attempts | Number of inputs |
+| 5 | Inputs | Balls |
+
+### 1.3 Identifying Client's Objectives
+_Step.1: prepare a list of design objectives_
+` Table 3: Objective identified `
+|SI No. | Objectives|
+|-------|-----------|
+| 1 | Machine should be semi-automatic |
+| 2 | Machine should be portable |
+| 3 | Machine should be low maintenance | 
+## Problem definition version 1.1 
+Design a semi-automatic gaming machine ,it should be portable and low maintenance.
+
+###1.4 Identifying constraints 
+_Step 1: Prepare to list of design constraints _
+` Table 4: Identified constraints `
+
+|SI No.| Constraints |
+|------|-------------|
+| 1 | Dimensions is 6 cubic ft | 
+| 2 | Specific game - FootBall |
+| 3 | Weight approx 5kg |
+| 4 | Cost of the machine should be within Rs-4000 |
+| 5 | A single should last upto 15 min |
+
+###Problem definition version 1.2 :
+Design a semi-automatic gaming machine ,it should be portable and low maintenance.
