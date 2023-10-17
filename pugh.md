@@ -217,6 +217,35 @@ td
 </body>
 
 </html>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Power consumption | 9 | Its not semi automatic
+Ease of Use | 7 | We need to just  press our foot against the trigger
+Portability | 5 | Bit hard to move the whole system
+Maintainence | 5 | As we use more, the spring may get damaged and need replacement
+Cost | 6 | Cost of tools
+2 | Power consumption | 9 | Its not semi automatic
+Ease of Use | 10 | We need to just  press our foot against the operator
+Portability | 9 | Movement can be done easily
+Maintainence | 8 | As its just weight, can be used for long time
+Cost | 6 | Less manual, more is the cost
+3 | Power consumption | 10 | It must be used manually
+Ease of Use | 6 | Every time need to lift the weight and lock it
+Portability | 7 | Looks heavy to move
+Maintainence | 9 | It doesn't involve any machinery, only weight
+Cost | 8 | More manual, less cost
+4 | Power consumption | 10 | It must be used manually
+Ease of Use | 5 | Every time need to pump the handle
+Portability | 8 | Looks light weight to move
+Maintainence | 9 | It doesn't involve any machinery, only pump
+Cost | 8 | More manual, less cost
+
+<!--EndFragment-->
+</body>
+</html>
 
 
